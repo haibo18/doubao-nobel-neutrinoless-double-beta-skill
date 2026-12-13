@@ -1,0 +1,5 @@
+name = "doubao-nobel-neutrinoless-double-beta-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
